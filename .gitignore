@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+venv.bak/
+.venv/
+
+# Poetry
+.poetry/
+.web_modules/
+
+# IDEs
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Misc
+*.log
+*.sqlite3
+*.db
+.env
+.env.*
